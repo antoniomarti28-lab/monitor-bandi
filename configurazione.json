@@ -2286,6 +2286,16 @@
       "quando_serve": "in_futuro",
       "bandi_visti": 8,
       "trovata_il": "2026-11-23"
+    },
+    {
+      "nome": "Ministero Lavoro",
+      "url": "https://www.lavoro.gov.it",
+      "tipo": "sito",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "a_chi_serve": "Il ministero promuove agevolazioni per giovani in tirocinio, inclusi contributi all’affitto, abbonamenti trasporti e borse di studio, utili a Antonio.",
+      "quando_serve": "in_futuro",
+      "bandi_visti": 17,
+      "trovata_il": "2026-11-30"
     }
   ],
   "archiviati": [
@@ -2300,13 +2310,11 @@
     "https://www.fondazionemediterraneo.org/index.php/attivita/amministrazione-trasparente-avvisi-bandi-e-gare"
   ],
   "esito_scoperta": {
-    "quando": "2026-11-23T16:30:16+00:00",
+    "quando": "2026-11-30T17:26:27+00:00",
     "esaminate": 13,
-    "trovate": 3,
+    "trovate": 1,
     "nomi": [
-      "Finanziamento APS Calabria",
-      "Erasmus+ Opportunità per organizzazioni",
-      "Erasmus+ Applicazione Individuale"
+      "Ministero Lavoro"
     ],
     "nota": ""
   },
