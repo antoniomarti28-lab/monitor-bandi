@@ -358,6 +358,19 @@
         "acqui terme"
       ],
       "nota": "Concorsi di tutta Italia: si tengono solo le voci che nominano un luogo del Piemonte (filtra). Spenta il 17/10/2026: Antonio ha trovato un tirocinio, il profilo cerca aiuti e non piu' lavoro."
+    },
+    {
+      "nome": "Ballet Junior de Geneve",
+      "url": "https://edgeneve.ch/feed/",
+      "ente": "Ballet Junior de Geneve",
+      "attivo": true,
+      "profili": [
+        5
+      ],
+      "cerca": "audizioni",
+      "citta": "Ginevra",
+      "paese": "CH",
+      "pagina_audizioni": true
     }
   ],
   "siti": [
@@ -1788,19 +1801,6 @@
       "paese": "CH"
     },
     {
-      "nome": "Ballet Junior de Geneve",
-      "url": "https://edgeneve.ch/for-the-english-speakers/auditioning-for-ballet-junior/",
-      "ente": "Ballet Junior de Geneve",
-      "attivo": true,
-      "profili": [
-        5
-      ],
-      "cerca": "audizioni",
-      "citta": "Ginevra",
-      "paese": "CH",
-      "pagina_audizioni": true
-    },
-    {
       "nome": "Beart Ballet Lausanne",
       "url": "https://www.bejart.ch/compagnie/auditions/",
       "ente": "Beart Ballet Lausanne",
@@ -2302,7 +2302,22 @@
     "24aa18ccccc46efa169e43eb905cb59651536f55",
     "c6abfc9dd38dacce39573f4d98738c8ea9a85974"
   ],
-  "riparazioni": {},
+  "riparazioni": {
+    "Ballet Junior de Geneve": {
+      "quando": "2026-12-04T06:07:21+00:00",
+      "riuscita": true,
+      "errore": "errore HTTP 404",
+      "come": "trovato il feed del sito",
+      "prima": {
+        "url": "https://edgeneve.ch/for-the-english-speakers/auditioning-for-ballet-junior/",
+        "tipo": "sito"
+      },
+      "dopo": {
+        "url": "https://edgeneve.ch/feed/",
+        "tipo": "feed"
+      }
+    }
+  },
   "proposte_scartate": [
     "https://www.fondazionecariplo.it/bandi",
     "https://www.fondazionecariplo.it/feed/",
