@@ -2316,24 +2316,6 @@
         "url": "https://edgeneve.ch/feed/",
         "tipo": "feed"
       }
-    },
-    "Audizioni - TuttoDanzaWeb": {
-      "quando": "2026-12-10T20:59:53+00:00",
-      "riuscita": false,
-      "errore": "non e' un feed valido",
-      "provati": 8
-    },
-    "Fondazione Unipolis": {
-      "quando": "2026-12-10T21:00:21+00:00",
-      "riuscita": false,
-      "errore": "nessun collegamento a bandi trovato in questa pagina",
-      "provati": 8
-    },
-    "Unione Buddhista 8x1000": {
-      "quando": "2026-12-10T21:00:41+00:00",
-      "riuscita": false,
-      "errore": "nessun collegamento a bandi trovato in questa pagina",
-      "provati": 8
     }
   },
   "proposte_scartate": [
