@@ -2316,18 +2316,6 @@
         "url": "https://edgeneve.ch/feed/",
         "tipo": "feed"
       }
-    },
-    "Audizioni - TuttoDanzaWeb": {
-      "quando": "2026-12-12T21:33:21+00:00",
-      "riuscita": false,
-      "errore": "non e' un feed valido",
-      "provati": 8
-    },
-    "Unione Buddhista 8x1000": {
-      "quando": "2026-12-12T21:33:42+00:00",
-      "riuscita": false,
-      "errore": "nessun collegamento a bandi trovato in questa pagina",
-      "provati": 8
     }
   },
   "proposte_scartate": [
