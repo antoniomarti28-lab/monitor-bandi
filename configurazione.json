@@ -2296,6 +2296,16 @@
       "quando_serve": "in_futuro",
       "bandi_visti": 17,
       "trovata_il": "2026-11-30"
+    },
+    {
+      "nome": "8xmille",
+      "url": "https://www.8xmille.it",
+      "tipo": "sito",
+      "ente": "8xmille",
+      "a_chi_serve": "Il progetto Casa San Paolino e altri alloggi solidali potrebbero offrire alloggi a prezzo calmierato o supporto per giovani in tirocinio, anche se non sono attualmente aperti bandi specifici.",
+      "quando_serve": "in_futuro",
+      "bandi_visti": 3,
+      "trovata_il": "2026-12-14"
     }
   ],
   "archiviati": [
@@ -2325,10 +2335,12 @@
     "https://www.fondazionemediterraneo.org/index.php/attivita/amministrazione-trasparente-avvisi-bandi-e-gare"
   ],
   "esito_scoperta": {
-    "quando": "2026-12-07T17:10:35+00:00",
-    "esaminate": 14,
-    "trovate": 0,
-    "nomi": [],
+    "quando": "2026-12-14T22:57:26+00:00",
+    "esaminate": 7,
+    "trovate": 1,
+    "nomi": [
+      "8xmille"
+    ],
     "nota": ""
   },
   "richiesta_giro": "2026-09-30T20:34:16+00:00",
