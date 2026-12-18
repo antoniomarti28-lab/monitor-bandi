@@ -2313,19 +2313,17 @@
     "c6abfc9dd38dacce39573f4d98738c8ea9a85974"
   ],
   "riparazioni": {
-    "Ballet Junior de Geneve": {
-      "quando": "2026-12-04T06:07:21+00:00",
-      "riuscita": true,
-      "errore": "errore HTTP 404",
-      "come": "trovato il feed del sito",
-      "prima": {
-        "url": "https://edgeneve.ch/for-the-english-speakers/auditioning-for-ballet-junior/",
-        "tipo": "sito"
-      },
-      "dopo": {
-        "url": "https://edgeneve.ch/feed/",
-        "tipo": "feed"
-      }
+    "Audizioni - TuttoDanzaWeb": {
+      "quando": "2026-12-18T11:22:20+00:00",
+      "riuscita": false,
+      "errore": "non e' un feed valido",
+      "provati": 8
+    },
+    "Unione Buddhista 8x1000": {
+      "quando": "2026-12-18T11:22:41+00:00",
+      "riuscita": false,
+      "errore": "nessun collegamento a bandi trovato in questa pagina",
+      "provati": 8
     }
   },
   "proposte_scartate": [
