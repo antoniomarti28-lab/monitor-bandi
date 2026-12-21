@@ -2306,6 +2306,16 @@
       "quando_serve": "in_futuro",
       "bandi_visti": 3,
       "trovata_il": "2026-12-14"
+    },
+    {
+      "nome": "Fondazione CRT Progetti e Bandi",
+      "url": "https://www.fondazionecrt.it/progetti-e-bandi",
+      "tipo": "sito",
+      "ente": "Fondazione CRT",
+      "a_chi_serve": "La Fondazione CRT finanzia progetti di arte, cultura e formazione, offrendo bandi e contributi che potrebbero interessare artisti, associazioni culturali e giovani talenti, anche se al momento non sono aperti bandi specifici per le loro attività",
+      "quando_serve": "in_futuro",
+      "bandi_visti": 2,
+      "trovata_il": "2026-12-21"
     }
   ],
   "archiviati": [
@@ -2320,11 +2330,11 @@
     "https://www.fondazionemediterraneo.org/index.php/attivita/amministrazione-trasparente-avvisi-bandi-e-gare"
   ],
   "esito_scoperta": {
-    "quando": "2026-12-14T22:57:26+00:00",
+    "quando": "2026-12-21T13:18:22+00:00",
     "esaminate": 7,
     "trovate": 1,
     "nomi": [
-      "8xmille"
+      "Fondazione CRT Progetti e Bandi"
     ],
     "nota": ""
   },
