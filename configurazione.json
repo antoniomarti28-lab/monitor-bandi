@@ -2322,7 +2322,32 @@
     "24aa18ccccc46efa169e43eb905cb59651536f55",
     "c6abfc9dd38dacce39573f4d98738c8ea9a85974"
   ],
-  "riparazioni": {},
+  "riparazioni": {
+    "Camera di commercio": {
+      "quando": "2026-12-29T13:59:38+00:00",
+      "riuscita": false,
+      "errore": "nessun collegamento a bandi trovato in questa pagina",
+      "provati": 8
+    },
+    "NUOVO IMAIE": {
+      "quando": "2026-12-29T13:59:58+00:00",
+      "riuscita": false,
+      "errore": "nessun collegamento a bandi trovato in questa pagina",
+      "provati": 8
+    },
+    "Audizioni - DanzaSi": {
+      "quando": "2026-12-29T14:00:20+00:00",
+      "riuscita": false,
+      "errore": "nessun collegamento a bandi trovato in questa pagina",
+      "provati": 8
+    },
+    "European Cultural Foundation": {
+      "quando": "2026-12-29T14:00:41+00:00",
+      "riuscita": false,
+      "errore": "nessun collegamento a bandi trovato in questa pagina",
+      "provati": 8
+    }
+  },
   "proposte_scartate": [
     "https://www.fondazionecariplo.it/bandi",
     "https://www.fondazionecariplo.it/feed/",
